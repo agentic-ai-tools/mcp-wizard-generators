@@ -5,4 +5,4 @@
 # It is a superset of requirements.txt; the constraint keeps shared pins identical.
 -r requirements.in
 -c requirements.txt
-boto3>=1.35,<2
+boto3>=1.44.12,<2
